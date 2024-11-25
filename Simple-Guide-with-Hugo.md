@@ -3,6 +3,10 @@
 
 This will be a simply guide on how to use this plugin with hugo and GitHub pages. Using other site generator should have a similar approach.
 
+## Step 0
+
+Please read the [README](https://github.com/yy4382/obsidian-static-site-export) to understand how this plugin works!
+
 ## Step 1: Have a working Hugo site.
 
 Follow Hugo's guide: [Quick start | Hugo](https://gohugo.io/getting-started/quick-start/) and [Host on GitHub Pages | Hugo](https://gohugo.io/hosting-and-deployment/hosting-on-github/).
